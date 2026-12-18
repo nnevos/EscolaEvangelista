@@ -1,0 +1,23 @@
+# Unreal - arquivos gerados
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj*
+
+# Plugins: so ignora o que e gerado
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Placeholders baixados ainda nao organizados
+_Downloads/
